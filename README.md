@@ -46,7 +46,6 @@ An advanced Python application that transforms your webcam into a powerful, gest
 3.  The camera window will appear. The mouse is **deactivated** by default.
 4.  Use the gestures below to control your computer!
 5.  To quit, press the **'q'** key while the camera window is active.
-
 ---
 
 ## 🤌 Gesture Guide
